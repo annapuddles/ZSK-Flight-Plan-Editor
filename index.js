@@ -81,6 +81,25 @@ function updateArrivalSlurl() {
 	updateSlurl(document.getElementById('arrival-slurl'), region, x, y, z);
 }
 
+function clearFlightPlan() {
+	document.getElementById('departure-region').value = '';
+	document.getElementById('departure-runway').value = '';
+	document.getElementById('departure-x').value = '';
+	document.getElementById('departure-y').value = '';
+	document.getElementById('departure-z').value = '';
+	document.getElementById('departure-heading').value = '';
+	document.getElementById('arrival-region').value = '';
+	document.getElementById('arrival-runway').value = '';
+	document.getElementById('arrival-x').value = '';
+	document.getElementById('arrival-y').value = '';
+	document.getElementById('arrival-z').value = '';
+	document.getElementById('arrival-heading').value = '';
+	document.getElementById('waypoints').innerHTML = '';
+
+	updateDepartureSlurl();
+	updateArrivalSlurl();
+}
+
 function addWaypoint(position, anchor, region, alt) {
 	const waypoints = document.getElementById('waypoints');
 
@@ -207,22 +226,7 @@ window.addEventListener('load', function() {
 	});
 
 	document.getElementById('clear')?.addEventListener('click', function() {
-		document.getElementById('departure-region').value = '';
-		document.getElementById('departure-runway').value = '';
-		document.getElementById('departure-x').value = '';
-		document.getElementById('departure-y').value = '';
-		document.getElementById('departure-z').value = '';
-		document.getElementById('departure-heading').value = '';
-		document.getElementById('arrival-region').value = '';
-		document.getElementById('arrival-runway').value = '';
-		document.getElementById('arrival-x').value = '';
-		document.getElementById('arrival-y').value = '';
-		document.getElementById('arrival-z').value = '';
-		document.getElementById('arrival-heading').value = '';
-		document.getElementById('waypoints').innerHTML = '';
-
-		updateDepartureSlurl();
-		updateArrivalSlurl();
+		clearFlightPlan();
 	});
 
 	document.getElementById('add-waypoint')?.addEventListener('click', function() {
@@ -345,4 +349,6 @@ window.addEventListener('load', function() {
 			document.getElementById('fp-close').click();
 		});
 	});
+
+	clearFlightPlan();
 });
