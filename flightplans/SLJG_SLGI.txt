@@ -1,0 +1,4 @@
+Spurness;09;<70,171,70>;090
+Xilted>Ensel>Subak>Phthalo Sands>Urupa>Miranda Delta>Wilson Landing>Kabuto>Silver Wake
+450>450>450>450>450>450>450>450>200
+Meighen;36R;<228,81,144>;360

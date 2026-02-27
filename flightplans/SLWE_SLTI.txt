@@ -1,0 +1,4 @@
+Liskamm;36;<128,16,66>;360
+Nautilus - Ualonuth>Mentha>de Ruyter>FairChang Bahia>Sif>Binnacle>Somagalags>Orlop>Warbern>Tonar>Doncastle>Gunport>Feazby>Wardroom>Atanua
+300>300>300>300>300>300>300>300>300>300>300>300>300>300>100
+Thorncliff;09;<28,140,0>;090

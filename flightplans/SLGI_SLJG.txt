@@ -1,0 +1,4 @@
+Meighen;18L;<228,240,144>;180
+Wilson Landing>Miranda Delta>Urupa>Phthalo Sands>Subak>Ensel>Xilted
+450>450>450>450>450>450>100
+Spurness;27;<157,171,70>;270

@@ -1,0 +1,54 @@
+body {
+	margin: 0.25em;
+}
+
+.buttons {
+	display: flex;
+	gap: 0.5em;
+	flex-wrap: wrap;
+}
+
+.runway {
+	display: grid;
+	grid-template-columns: repeat(2, max-content);
+	gap: 0.5em;
+	align-items: center;
+}
+
+.runway label {
+	text-align: right;
+}
+
+.badge {
+	font-size: inherit;
+}
+
+.runway fieldset {
+	display: contents;
+}
+
+.position {
+	display: grid;
+	grid-template-columns: repeat(6, max-content);
+	align-items: center;
+	gap: 0.5em;
+}
+
+#waypoints {
+	display: grid;
+	grid-template-columns: repeat(7, max-content);
+	gap: 0.5em;
+	align-items: center;
+}
+
+.waypoint {
+	display: contents;
+}
+
+#flightplans .offcanvas-body button {
+	width: 100%;
+}
+
+.flightplan {
+	cursor: pointer;
+}

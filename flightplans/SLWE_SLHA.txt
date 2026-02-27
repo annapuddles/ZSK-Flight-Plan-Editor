@@ -1,0 +1,4 @@
+Liskamm;36;<128,228,66>;360
+Nautilus - Ualonuth>Von Lorenon>Blake Sea - Turnbuckle>Blake Shore
+300>300>300>100
+Santa Catalina;36L;<109,50,21>;360

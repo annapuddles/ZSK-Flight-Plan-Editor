@@ -1,0 +1,154 @@
+<?xml version="1.0"?>
+<html xmlns="http://www.w3.org/1999/xhtml" data-bs-theme="dark">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width,initial-scale=1"/>
+    <title>ZSK Flight Plan Editor</title>
+    <link rel="icon" href="favicon.ico"/>
+    <link rel="stylesheet" href="bootstrap-5.3.3-dist/css/bootstrap.min.css"/>
+    <script src="bootstrap-5.3.3-dist/js/bootstrap.min.js"/>
+    <link rel="stylesheet" href="fontawesome-free-6.2.0-web/css/fontawesome.min.css"/>
+    <link rel="stylesheet" href="fontawesome-free-6.2.0-web/css/solid.min.css"/>
+    <link rel="stylesheet" href="index.css"/>
+    <script src="index.js"/>
+  </head>
+  <body>
+    <p>
+      <a href="..">
+        <i class="fa-solid fa-left-long"/>
+        <span>Air Poodle</span>
+      </a>
+    </p>
+    <h1 class="text-primary"><i class="fa-solid fa-plane-circle-check"/> ZSK Flight Plan Editor</h1>
+    <p>Follow the steps below to create a ZSK flight plan notecard, which can be loaded into the FMS on the <a href="https://zskdigitaldesigns.wixsite.com/home/lj-45xr" target="_blank">Learjet 45XR</a> and the <a href="https://kev7993.wixsite.com/husky-aviation/falcon-7x-brochure" target="_blank">Falcon 7x</a>. For more information, refer to <a href="https://kev7993.wixsite.com/husky-aviation/falcon7xmanual#comp-k8mht8dh" target="_blank">the Falcon 7x manual</a>.</p>
+    <hr/>
+    <section>
+      <h2 class="text-secondary"><i class="fa-solid fa-upload"/> 1. Import a notecard</h2>
+      <p>Optionally start from an existing ZSK flight plan notecard by uploading a text file or pasting it from your clipboard. There are also example flight plans you can load.</p>
+      <div class="buttons">
+        <input type="file" id="upload" class="btn btn-primary"/>
+        <button type="button" class="btn btn-primary" id="paste">
+          <i class="fa-solid fa-clipboard"/>
+          <span>Paste from clipboard</span>
+        </button>
+        <button type="button" class="btn btn-primary" data-bs-toggle="offcanvas" href="#flightplans">
+          <i class="fa-solid fa-folder"/>
+          <span>Load example flight plan</span>
+        </button>
+        <button type="button" class="btn btn-danger" id="clear">
+          <i class="fa-solid fa-trash"/>
+          <span>Clear flight plan</span>
+        </button>
+      </div>
+    </section>
+    <hr/>
+    <section>
+      <h2 class="text-secondary"><i class="fa-solid fa-plane-departure"/> 2. Departure</h2>
+      <p>Enter the departure runway information. Paste in the SLURL of the runway to quickly fill in the region and position.</p>
+      <p>
+        <button type="button" class="btn btn-sm btn-primary" id="departure-slurl-btn">
+          <i class="fa-solid fa-clipboard"/>
+          <span>Paste SLURL</span>
+        </button>
+        &#160;
+        <span id="departure-slurl"/>
+      </p>
+      <p class="runway">
+        <span class="badge bg-dark"><i class="fa-solid fa-map"/> Region</span>
+        <input class="form-control form-control-sm departure-slurl-update" id="departure-region"/>
+        <span class="badge bg-dark"><i class="fa-solid fa-road"/> Runway</span>
+        <input class="form-control form-control-sm" id="departure-runway"/>
+        <span class="badge bg-dark"><i class="fa-solid fa-location"/> Position</span>
+        <div class="position">
+          <span class="badge bg-danger">X</span>
+          <input class="form-control form-control-sm departure-slurl-update" id="departure-x" type="number" min="0" max="256"/>
+          <span class="badge bg-success">Y</span>
+          <input class="form-control form-control-sm departure-slurl-update" id="departure-y" type="number" min="0" max="256"/>
+          <span class="badge bg-info">Z</span>
+          <input class="form-control form-control-sm departure-slurl-update" id="departure-z" type="number" min="0" max="4096"/>
+        </div>
+        <span class="badge bg-dark"><i class="fa-solid fa-compass"/> Heading</span>
+        <input class="form-control form-control-sm" id="departure-heading" type="number" min="1" max="360"/>
+      </p>
+    </section>
+    <hr/>
+    <section>
+      <h2 class="text-secondary"><i class="fa-solid fa-route"/> 3. Waypoints</h2>
+      <p>Add a list of regions along the route and the altitude to hold at each.</p>
+      <p id="waypoints"/>
+      <p>
+        <button class="btn btn-primary" type="button" id="add-waypoint" title="Add a new waypoint at the end of the list">
+          <i class="fa-solid fa-plus"/>
+        </button>
+      </p>
+    </section>
+    <hr/>
+    <section>
+      <h2 class="text-secondary"><i class="fa-solid fa-plane-arrival"/> 4. Arrival</h2>
+      <p>Enter the arrival runway information. Paste in the SLURL of the runway to quickly fill in the region and position.</p>
+      <p>
+        <button type="button" class="btn btn-sm btn-primary" id="arrival-slurl-btn">
+          <i class="fa-solid fa-clipboard"/>
+          <span>Paste SLURL</span>
+        </button>
+        &#160;
+        <span id="arrival-slurl"/>
+      </p>
+      <p class="runway">
+        <span class="badge bg-dark"><i class="fa-solid fa-map"/> Region</span>
+        <input class="form-control form-control-sm arrival-slurl-update" id="arrival-region"/>
+        <span class="badge bg-dark"><i class="fa-solid fa-road"/> Runway</span>
+        <input class="form-control form-control-sm" id="arrival-runway"/>
+        <span class="badge bg-dark"><i class="fa-solid fa-location"/> Position</span>
+        <div class="position">
+          <span class="badge bg-danger">X</span>
+          <input class="form-control form-control-sm arrival-slurl-update" id="arrival-x" type="number" min="0" max="256"/>
+          <span class="badge bg-success">Y</span>
+          <input class="form-control form-control-sm arrival-slurl-update" id="arrival-y" type="number" min="0" max="256"/>
+          <span class="badge bg-info">Z</span>
+          <input class="form-control form-control-sm arrival-slurl-update" id="arrival-z" type="number" min="0" max="4096"/>
+        </div>
+        <span class="badge bg-dark"><i class="fa-solid fa-compass"/> Heading</span>
+        <input class="form-control form-control-sm" id="arrival-heading" type="number" min="1" max="360"/>
+      </p>
+    </section>
+    <hr/>
+    <section>
+      <h2 class="text-secondary"><i class="fa-solid fa-download"/> 5. Get notecard</h2>
+      <p>Download or copy the flight plan to your clipboard in the ZSK flight plan notecard format.</p>
+      <div class="buttons">
+        <button class="btn btn-primary" type="button" id="download">
+          <i class="fa-solid fa-download"/>
+          <span>Download</span>
+        </button>
+        <button class="btn btn-primary" type="button" id="copy-notecard">
+          <i class="fa-solid fa-clipboard"/>
+          <span>Copy to clipboard</span>
+        </button>
+      </div>
+    </section>
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="flightplans">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title"><i class="fa-solid fa-folder"/> Flight Plans</h5>
+        <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" id="fp-close"/>
+      </div>
+      <div class="offcanvas-body">
+        <div class="flightplan" data-from="SLDB" data-to="SLJG" data-desc="DeAngelo Batista (Gaeta V) to Jeogeot Gulf"/>
+        <div class="flightplan" data-from="SLDC" data-to="SLWE" data-desc="DanCan to Angels S2 East"/>
+        <div class="flightplan" data-from="SLEQ" data-to="SLSN" data-desc="Angels E3 to SNO"/>
+        <div class="flightplan" data-from="SLGI" data-to="SLJG" data-desc="Gateway to Jeogeot Gulf"/>
+        <div class="flightplan" data-from="SLGI" data-to="SLWE" data-desc="Gateway to Angels S2 East"/>
+        <div class="flightplan" data-from="SLHA" data-to="SLWE" data-desc="Hollywood to Angels S2 East"/>
+        <div class="flightplan" data-from="SLJG" data-to="SLGI" data-desc="Jeogeot Gulf to Gateway"/>
+        <div class="flightplan" data-from="SLSN" data-to="SLEQ" data-desc="SNO to Angels E3"/>
+        <div class="flightplan" data-from="SLSN" data-to="SLWE" data-desc="SNO to Angels S2 East"/>
+        <div class="flightplan" data-from="SLWE" data-to="SLAS" data-desc="Angels S2 East to Schipol"/>
+        <div class="flightplan" data-from="SLWE" data-to="SLDC" data-desc="Angels S2 East to DanCan"/>
+        <div class="flightplan" data-from="SLWE" data-to="SLGI" data-desc="Angels S2 East to Gateway"/>
+        <div class="flightplan" data-from="SLWE" data-to="SLHA" data-desc="Angels S2 East to Hollywood"/>
+        <div class="flightplan" data-from="SLWE" data-to="SLSN" data-desc="Angels S2 East to SNO"/>
+        <div class="flightplan" data-from="SLWE" data-to="SLTI" data-desc="Angels S2 East to Thorncliff"/>
+      </div>
+    </div>
+  </body>
+</html>

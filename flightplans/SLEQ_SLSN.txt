@@ -1,0 +1,4 @@
+Masocado;09;<206,118,80>;090
+SH5>Blake Sea - Bering>Blake Sea - Lanyard>Siracusa>Blake Sea - Lanyard>Blake Sea - China>Blake Sea - Aegean
+300>300>300>100
+Vestnes;09R;<199,128,31>;090

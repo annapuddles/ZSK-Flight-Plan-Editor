@@ -1,0 +1,4 @@
+Airport SNO;27R;<198,243,31>;270
+SH5>Blake Sea - Bering>Blake Sea - Lanyard>Siracusa
+300>300>300>100
+Masocado;27;<206,118,80>;270
