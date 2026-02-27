@@ -119,7 +119,7 @@ function addWaypoint(position, anchor, region, alt) {
 	deleteBtn.type = 'button';
 	deleteBtn.className = 'delete-waypoint btn btn-sm btn-danger';
 	deleteBtn.title = 'Remove the waypoint';
-	deleteBtn.innerHTML = '<i class="fa-solid fa-x"/>';
+	deleteBtn.innerHTML = '<i class="fa-solid fa-minus"/>';
 	deleteBtn.addEventListener('click', () => waypoint.remove());
 
 	let insertBeforeBtn = document.createElement('button');
