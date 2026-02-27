@@ -326,7 +326,7 @@ window.addEventListener('load', function() {
 		fp.className = 'flightplan card text-white bg-primary mb-3';
 		let fpCardHeader = document.createElement('div');
 		fpCardHeader.className = 'card-header';
-		fpCardHeader.innerHTML = `<i class="fa-solid fa-plane-departure"/> ${fr} <i class="fa-solid fa-right-long"/> ${to} <i class="fa-solid fa-plane-arrival"/>`;
+		fpCardHeader.innerHTML = `<i class="fa-solid fa-plane-departure"/> <span class="badge bg-primary">${fr}</span> <i class="fa-solid fa-right-long"/> <span class="badge bg-primary">${to}</span> <i class="fa-solid fa-plane-arrival"/>`;
 
 		fp.appendChild(fpCardHeader);
 
