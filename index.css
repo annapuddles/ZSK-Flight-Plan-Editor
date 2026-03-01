@@ -1,5 +1,7 @@
 body {
-	margin: 0.25em;
+	width: max-content;
+	max-width: 100vw;
+	margin: auto;
 }
 
 .buttons {
