@@ -46,7 +46,7 @@
       <h2 class="text-secondary"><i class="fa-solid fa-plane-departure"/> 2. Departure</h2>
       <p>Enter the departure runway information. Paste in the SLURL of the runway to quickly fill in the region and position.</p>
       <p>
-        <button type="button" class="btn btn-sm btn-primary" id="departure-slurl-btn">
+        <button type="button" class="btn btn-sm btn-primary" id="departure-slurl-btn" title="Paste the SLURL of the departure runway">
           <i class="fa-solid fa-clipboard"/>
           <span>Paste SLURL</span>
         </button>
@@ -74,11 +74,15 @@
     <hr/>
     <section>
       <h2 class="text-secondary"><i class="fa-solid fa-route"/> 3. Waypoints</h2>
-      <p>Add a list of regions along the route and the altitude to hold at each.</p>
+      <p>Add a list of regions along the route and the altitude to hold at each. You can paste in a list of SLURLs to quickly create a series of waypoints.</p>
       <p id="waypoints"/>
       <p>
         <button class="btn btn-primary" type="button" id="add-waypoint" title="Add a new waypoint at the end of the list">
           <i class="fa-solid fa-plus"/>
+        </button>
+        <button class="btn btn-primary" type="button" id="paste-waypoint" title="Paste SLURL(s) of a waypoints">
+          <i class="fa-solid fa-clipboard"/>
+          <span>Paste SLURL(s)</span>
         </button>
       </p>
     </section>
@@ -87,7 +91,7 @@
       <h2 class="text-secondary"><i class="fa-solid fa-plane-arrival"/> 4. Arrival</h2>
       <p>Enter the arrival runway information. Paste in the SLURL of the runway to quickly fill in the region and position.</p>
       <p>
-        <button type="button" class="btn btn-sm btn-primary" id="arrival-slurl-btn">
+        <button type="button" class="btn btn-sm btn-primary" id="arrival-slurl-btn" title="Paste the SLURL of the arrival runway">
           <i class="fa-solid fa-clipboard"/>
           <span>Paste SLURL</span>
         </button>
@@ -114,7 +118,7 @@
     </section>
     <hr/>
     <section>
-      <h2 class="text-secondary"><i class="fa-solid fa-download"/> 5. Get notecard</h2>
+      <h2 class="text-secondary"><i class="fa-solid fa-download"/> 5. Save the notecard</h2>
       <p>Download or copy the flight plan to your clipboard in the ZSK flight plan notecard format.</p>
       <div class="buttons">
         <button class="btn btn-primary" type="button" id="download">

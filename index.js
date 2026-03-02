@@ -350,5 +350,15 @@ window.addEventListener('load', function() {
 		});
 	});
 
+	document.getElementById('paste-waypoint').addEventListener('click', function() {
+		navigator.clipboard.readText().then(text => {
+			text.split('\n').forEach(line => {
+				const slurl = new URL(line.split(',')[0]);
+				const segments = slurl.pathname.split('/');
+				addWaypoint(null, null, decodeURI(segments[2]), segments[5]);
+			});
+		});
+	});
+
 	clearFlightPlan();
 });
