@@ -1,0 +1,4 @@
+Bergheim;27;<150,136,24>;270
+Ledgemont>Acquarone>Yellowjacket>Deno>Silver Wake>Cass>Yamato
+450>450>450>450>300>300>100
+Abbotts;27;<239,46,25>;270

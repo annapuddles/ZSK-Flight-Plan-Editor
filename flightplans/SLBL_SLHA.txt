@@ -1,0 +1,4 @@
+Buffalo Springs;27;<74,81,23>;270
+Lavon>Shell Yeah>Stromberg>Smythe>Chiffre>Willock>Lamashtu>Wardroom>Feazby>Gunport>Doncastle>Tonar>Warbern>Orlop>Somagalags>Binnacle>Sif>FairChang Bahia>de Ruyter>Mentha>De La More>Nautilus - Syllohom>Blake Coast
+450>450>250>250>250>250>250>250>250>250>250>250>250>250>250>250>250>250>250>250>250>250>100
+Santa Catalina;36L;<109,50,21>;360

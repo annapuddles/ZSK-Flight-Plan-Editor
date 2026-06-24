@@ -1,0 +1,4 @@
+Venrigalli;09R;<30,195,85>;090
+Bildad>Red Snapper>Arezzo>Psychwar>Takamaka Isle>Pledder>Loona>Leoming>Cividale>Volterra>Viterbo>Urbino>Rannet>Orvieto>Norcia>Gerache>Port Pawtee
+300>300>300>300>300>300>300>300>300>300>300>300>300>300>300>500>500
+Absolution;36R;<235,25,390>;360

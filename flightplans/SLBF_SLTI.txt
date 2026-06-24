@@ -1,0 +1,4 @@
+Costner Bay;13;<54,144,0>;130
+Pantelleria>Yachtmans Home>Yellowjacket>Fiddlesticks>Newbank>Lavon>Shell Yeah>Stromberg>Smythe>Chiffre>Willock>Lamashtu>Atanua
+450>450>450>450>450>450>300>300>300>300>300>100>100
+Thorncliff;09;<32,139,59>;090

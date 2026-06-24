@@ -1,0 +1,4 @@
+Cavanaugh;36;<202,228,106>;360
+Aegean>Pimushe>Osterhout>Crystal
+300>300>300>200
+Axel;18R;<98,250,144>;180

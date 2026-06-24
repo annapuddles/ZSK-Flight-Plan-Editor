@@ -1,0 +1,4 @@
+Cecropia;18;<224,37,29>;180
+Jessie>Yelas>Cub>Crystal
+300>300>300>100
+Axel;18R;<98,247,144>;180
