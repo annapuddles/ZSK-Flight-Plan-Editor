@@ -141,12 +141,21 @@ function addWaypoint(position, anchor, region, alt) {
 	deleteBtn.innerHTML = '<i class="fa-solid fa-minus"/>';
 	deleteBtn.addEventListener('click', () => waypoint.remove());
 
+	let insertBtns = document.createElement('div');
+	insertBtns.className = 'input-group';
+
 	let insertBeforeBtn = document.createElement('button');
 	insertBeforeBtn.type = 'button';
 	insertBeforeBtn.className = 'insert-waypoint btn btn-sm btn-primary';
 	insertBeforeBtn.title = 'Add a new waypoint before this one';
 	insertBeforeBtn.innerHTML = '<i class="fa-solid fa-caret-up"/>';
 	insertBeforeBtn.addEventListener('click', () => addWaypoint('before', waypoint));
+
+	let insertLbl = document.createElement('button');
+	insertLbl.type = 'button';
+	insertLbl.className = 'btn btn-sm btn-primary';
+	insertLbl.innerHTML = '<i class="fa-solid fa-plus"/>';
+	insertLbl.disabled = true;
 
 	let insertAfterBtn = document.createElement('button');
 	insertAfterBtn.type = 'button';
@@ -155,12 +164,15 @@ function addWaypoint(position, anchor, region, alt) {
 	insertAfterBtn.innerHTML = '<i class="fa-solid fa-caret-down"/>';
 	insertAfterBtn.addEventListener('click', () => addWaypoint('after', waypoint));
 
+	insertBtns.appendChild(insertBeforeBtn);
+	insertBtns.appendChild(insertLbl);
+	insertBtns.appendChild(insertAfterBtn);
+
 	waypoint.appendChild(icon);
 	waypoint.appendChild(regionInput);
 	waypoint.appendChild(altInput);
 	waypoint.appendChild(slurl);
-	waypoint.appendChild(insertBeforeBtn);
-	waypoint.appendChild(insertAfterBtn);
+	waypoint.appendChild(insertBtns);
 	waypoint.appendChild(deleteBtn);
 
 	if (anchor) {
